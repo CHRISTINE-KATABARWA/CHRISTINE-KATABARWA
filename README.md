@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hey!👋 I'm Christine Katabarwa
 
-<!--
-**CHRISTINE-KATABARWA/CHRISTINE-KATABARWA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Biostatistician with a strong foundation in survival analysis, longitudinal modeling, Bayesian inference, and reproducible data analysis. I work extensively in **R** and **SAS** to develop robust statistical workflows, evaluate modelling strategies, and analyze complex biomedical and clinical datasets. My interests lie in applying biostatistical methods to generate meaningful insights that support evidence-based healthcare.
 
-Here are some ideas to get you started:
+## 🔎 Key Interests
+- Survival data analysis
+- Longitudinal data analysis
+- Bayesian data analysis
+- Statistical programming for clinical studies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧪 Project Portfolio
+- Survival analysis of Hodgkin lymphoma patient data: Survival modeling and residual diagnostics
+- Longitudinal modelling of hemodialysis patient outcomes: Mixed-effects models, variance structure exploration, and model comparison
+
+## 💼  Skills
+- Languages: R, SAS
+- Statistical methodology: Survival data analysis, Bayesian tools, Longitudinal data analysis, clinical data analysis
+
+## 📬 Reach me at
+[LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/christine-katabarwa-877985241/)
+
+😃 Always happy to connect and collaborate on biostatistics, statistical programming, or related projects.
